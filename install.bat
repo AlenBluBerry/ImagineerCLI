@@ -1,10 +1,10 @@
 @echo off
-REM Quick installer for bb-ai-cli on Windows
+REM Quick installer for imgcli on Windows
 REM This script sets up the CLI and makes it available globally
 
 echo.
 echo ========================================
-echo  bb-ai-cli Installation Script
+echo  imgcli Installation Script
 echo ========================================
 echo.
 
@@ -33,7 +33,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-echo [3/4] Installing bb-ai-cli...
+echo [3/4] Installing imgcli...
 pip install -e . --quiet
 if errorlevel 1 (
     echo ERROR: Failed to install package
@@ -42,11 +42,11 @@ if errorlevel 1 (
 )
 
 echo [4/4] Verifying installation...
-bb-ai-cli --version
+imgcli --version
 if errorlevel 1 (
     echo WARNING: Installation may have issues
     echo Try running: venv\Scripts\activate.bat
-    echo Then: bb-ai-cli --version
+    echo Then: imgcli --version
 ) else (
     echo.
     echo ========================================
@@ -55,8 +55,8 @@ if errorlevel 1 (
     echo.
     echo Next steps:
     echo   1. Activate: venv\Scripts\activate.bat
-    echo   2. Configure: bb-ai-cli config set-key gemini
-    echo   3. Create: bb-ai-cli create image "Your prompt"
+    echo   2. Configure: imgcli config set-key gemini
+    echo   3. Create: imgcli create image "Your prompt"
     echo.
     echo See INSTALL.md for more details.
     echo.

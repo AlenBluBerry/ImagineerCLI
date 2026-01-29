@@ -3,10 +3,10 @@
 ## ✨ What You Can Now Do
 
 ```bash
-bb-ai-cli create image "Your prompt"
-bb-ai-cli create poster --style cyberpunk "Event"
-bb-ai-cli config set-key gemini
-bb-ai-cli models list
+imgcli create image "Your prompt"
+imgcli create poster --style cyberpunk "Event"
+imgcli config set-key gemini
+imgcli models list
 ```
 
 **From anywhere on your system** - no need to cd into the project directory!
@@ -39,8 +39,8 @@ pip install -e .
 
 ### Verify Installation
 ```bash
-bb-ai-cli --version
-# Output: bb-ai-cli, version 0.1.0
+imgcli --version
+# Output: imgcli, version 0.1.0
 ```
 
 ---
@@ -87,9 +87,9 @@ python main.py models list
 ### After ✨
 ```bash
 # Can use from anywhere!
-bb-ai-cli create image "prompt"
-bb-ai-cli config set-key gemini
-bb-ai-cli models list
+imgcli create image "prompt"
+imgcli config set-key gemini
+imgcli models list
 ```
 
 ---
@@ -98,23 +98,23 @@ bb-ai-cli models list
 
 ```bash
 # Create an image
-bb-ai-cli create image "A serene mountain landscape"
+imgcli create image "A serene mountain landscape"
 
 # Design a poster with style
-bb-ai-cli create poster --style cyberpunk "Music Festival 2024"
+imgcli create poster --style cyberpunk "Music Festival 2024"
 
 # Create UI mockup
-bb-ai-cli create ui --style glassmorphism "Fintech Dashboard"
+imgcli create ui --style glassmorphism "Fintech Dashboard"
 
 # Configure API keys
-bb-ai-cli config set-key gemini
-bb-ai-cli config set-key gpt
-bb-ai-cli config set-key sd
+imgcli config set-key gemini
+imgcli config set-key gpt
+imgcli config set-key sd
 
 # Explore options
-bb-ai-cli models list
-bb-ai-cli models styles
-bb-ai-cli config list
+imgcli models list
+imgcli models styles
+imgcli config list
 ```
 
 ---
@@ -125,9 +125,9 @@ bb-ai-cli config list
 - [ ] Create venv: `python -m venv venv`
 - [ ] Activate venv: `venv\Scripts\activate` (or `source venv/bin/activate`)
 - [ ] Install: `pip install -e .`
-- [ ] Verify: `bb-ai-cli --version`
-- [ ] Configure: `bb-ai-cli config set-key gemini`
-- [ ] Test: `bb-ai-cli create image "test"`
+- [ ] Verify: `imgcli --version`
+- [ ] Configure: `imgcli config set-key gemini`
+- [ ] Test: `imgcli create image "test"`
 
 ---
 
@@ -148,7 +148,7 @@ bb-ai-cli config list
 
 The installation creates these commands (both work the same):
 
-- `bb-ai-cli` - Standard entry point
+- `imgcli` - Standard entry point
 - `bb_ai_cli` - Underscore variant (for systems that don't like hyphens)
 
 ---
@@ -156,11 +156,11 @@ The installation creates these commands (both work the same):
 ## 📦 Package Information
 
 ```
-Package Name: bb-ai-cli
+Package Name: imgcli
 Version: 0.1.0
 Python: 3.9+
 OS: Windows, macOS, Linux
-Entry Points: bb-ai-cli, bb_ai_cli
+Entry Points: imgcli, bb_ai_cli
 Location: Installed in Python environment
 ```
 
@@ -172,16 +172,16 @@ After installation, set up your API keys:
 
 ```bash
 # Google Gemini (recommended - free tier)
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 
 # OpenAI
-bb-ai-cli config set-key gpt
+imgcli config set-key gpt
 
 # Stability AI
-bb-ai-cli config set-key sd
+imgcli config set-key sd
 
 # View all configured keys
-bb-ai-cli config list
+imgcli config list
 ```
 
 ---
@@ -231,8 +231,8 @@ See **INSTALL.md** for more troubleshooting.
 
 1. **Install** using one of the methods above
 2. **Configure** your first API key
-3. **Create** something with `bb-ai-cli create image "prompt"`
-4. **Explore** with `bb-ai-cli models list`
+3. **Create** something with `imgcli create image "prompt"`
+4. **Explore** with `imgcli models list`
 5. **Learn** more in the documentation files
 
 ---
@@ -243,7 +243,7 @@ See **INSTALL.md** for more troubleshooting.
 - **Usage?** → README.md
 - **Prompts?** → PROMPTING.md
 - **Architecture?** → ARCHITECTURE.md
-- **Command help?** → `bb-ai-cli --help`
+- **Command help?** → `imgcli --help`
 
 ---
 
@@ -252,7 +252,7 @@ See **INSTALL.md** for more troubleshooting.
 The Creative AI CLI is now a fully-fledged command-line tool.
 
 ```bash
-bb-ai-cli create image "Your creative vision"
+imgcli create image "Your creative vision"
 ```
 
 **Terminal, but aesthetic. Powerful, but playful.** 🎨✨

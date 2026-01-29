@@ -2,7 +2,7 @@
 
 ## ✨ What's Changed
 
-The CLI has been converted from a simple Python script to a **proper installable package** that can be used as a global command: `bb-ai-cli`
+The CLI has been converted from a simple Python script to a **proper installable package** that can be used as a global command: `imgcli`
 
 ### Before
 ```bash
@@ -11,7 +11,7 @@ python main.py create image "prompt"
 
 ### After
 ```bash
-bb-ai-cli create image "prompt"
+imgcli create image "prompt"
 ```
 
 ---
@@ -78,7 +78,7 @@ source venv/bin/activate
 pip install -e .
 
 # Verify
-bb-ai-cli --version
+imgcli --version
 ```
 
 ### Method 3: Production Installation
@@ -103,13 +103,13 @@ pip install -e .
 
 ### Step 2: Configure
 ```bash
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 # Paste your API key
 ```
 
 ### Step 3: Create
 ```bash
-bb-ai-cli create image "A mountain landscape at sunset"
+imgcli create image "A mountain landscape at sunset"
 ```
 
 That's it! 🎉
@@ -118,36 +118,36 @@ That's it! 🎉
 
 ## 📋 Command Reference
 
-After installation, use `bb-ai-cli` from anywhere:
+After installation, use `imgcli` from anywhere:
 
 ### Creating Assets
 ```bash
-bb-ai-cli create <TYPE> "<PROMPT>" [OPTIONS]
+imgcli create <TYPE> "<PROMPT>" [OPTIONS]
 
 Types: image, ui, poster, comic, fashion, moodboard, wireframe, palette, typography
 ```
 
 ### Managing Keys
 ```bash
-bb-ai-cli config set-key <provider>     # Add key
-bb-ai-cli config get-key <provider>     # View (masked)
-bb-ai-cli config list                   # List all
-bb-ai-cli config delete-key <provider>  # Remove
+imgcli config set-key <provider>     # Add key
+imgcli config get-key <provider>     # View (masked)
+imgcli config list                   # List all
+imgcli config delete-key <provider>  # Remove
 ```
 
 ### Exploring
 ```bash
-bb-ai-cli models list       # All models
-bb-ai-cli models info <m>   # Model details
-bb-ai-cli models styles     # All styles
+imgcli models list       # All models
+imgcli models info <m>   # Model details
+imgcli models styles     # All styles
 ```
 
 ### Help
 ```bash
-bb-ai-cli --help
-bb-ai-cli create --help
-bb-ai-cli config --help
-bb-ai-cli models --help
+imgcli --help
+imgcli create --help
+imgcli config --help
+imgcli models --help
 ```
 
 ---
@@ -165,7 +165,7 @@ bb-ai-cli models --help
 
 ### Option 1: During CLI Use
 ```bash
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 # Paste your key when prompted
 ```
 
@@ -179,7 +179,7 @@ STABILITY_API_KEY=your-key-here
 
 ### Option 3: Direct Command
 ```bash
-bb-ai-cli config set-key gemini --key "your-key-here"
+imgcli config set-key gemini --key "your-key-here"
 ```
 
 ---
@@ -188,25 +188,25 @@ bb-ai-cli config set-key gemini --key "your-key-here"
 
 ```bash
 # Image generation
-bb-ai-cli create image "Sci-fi landscape"
+imgcli create image "Sci-fi landscape"
 
 # Poster design
-bb-ai-cli create poster --style cyberpunk "Festival poster"
+imgcli create poster --style cyberpunk "Festival poster"
 
 # UI mockup
-bb-ai-cli create ui --style glassmorphism "Dashboard"
+imgcli create ui --style glassmorphism "Dashboard"
 
 # Color palette
-bb-ai-cli create palette "Luxury brand colors"
+imgcli create palette "Luxury brand colors"
 
 # With temperature control
-bb-ai-cli create image --temperature 0.9 "Creative concept"
+imgcli create image --temperature 0.9 "Creative concept"
 
 # Using different model
-bb-ai-cli create poster --model sd "Product design"
+imgcli create poster --model sd "Product design"
 
 # Multiple options
-bb-ai-cli create ui \
+imgcli create ui \
   --model gpt \
   --style minimal-luxury \
   --temperature 0.5 \
@@ -221,19 +221,19 @@ Verify everything is working:
 
 ```bash
 # 1. Check version
-bb-ai-cli --version
-# Output: bb-ai-cli, version 0.1.0
+imgcli --version
+# Output: imgcli, version 0.1.0
 
 # 2. Check help
-bb-ai-cli --help
+imgcli --help
 # Output: Click command help
 
 # 3. Check config
-bb-ai-cli config list
+imgcli config list
 # Output: Configured providers
 
 # 4. Test creation (if API key is set)
-bb-ai-cli create image "test"
+imgcli create image "test"
 ```
 
 ---
@@ -253,7 +253,7 @@ pip install -e . --force-reinstall
 ### Issue: "No API key configured"
 **Solution:**
 ```bash
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 # Follow prompts to enter your API key
 ```
 
@@ -291,7 +291,7 @@ If you make changes to the code:
 # Since you installed with `-e` (editable), changes take effect immediately
 # Just edit the files and run the command again
 
-bb-ai-cli create image "test"  # Will use updated code
+imgcli create image "test"  # Will use updated code
 ```
 
 To reinstall after major changes:
@@ -306,7 +306,7 @@ pip install -e . --force-reinstall
 To remove the CLI:
 
 ```bash
-pip uninstall bb-ai-cli
+pip uninstall imgcli
 ```
 
 This removes the command but leaves your project files intact.
@@ -317,7 +317,7 @@ This removes the command but leaves your project files intact.
 
 ### Adding to System PATH (Windows)
 
-If `bb-ai-cli` doesn't work from other directories:
+If `imgcli` doesn't work from other directories:
 
 1. Run PowerShell as Administrator
 2. Find your virtual environment path (usually `c:\Users\Alen\AI_CLI\venv\Scripts`)
@@ -325,14 +325,14 @@ If `bb-ai-cli` doesn't work from other directories:
 
 Or use the full path:
 ```bash
-c:\Users\Alen\AI_CLI\venv\Scripts\bb-ai-cli create image "test"
+c:\Users\Alen\AI_CLI\venv\Scripts\imgcli create image "test"
 ```
 
 ### Creating Aliases (Unix/macOS)
 
 Add to your `.bashrc` or `.zshrc`:
 ```bash
-alias ai='bb-ai-cli'
+alias ai='imgcli'
 ```
 
 Then use:
@@ -348,11 +348,11 @@ ai config list
 Everything is set up. Start creating:
 
 ```bash
-bb-ai-cli create image "Your first masterpiece"
+imgcli create image "Your first masterpiece"
 ```
 
 ---
 
-**Questions?** See the other documentation files or run `bb-ai-cli --help`
+**Questions?** See the other documentation files or run `imgcli --help`
 
 **Terminal, but aesthetic. Powerful, but playful.** 🎨✨

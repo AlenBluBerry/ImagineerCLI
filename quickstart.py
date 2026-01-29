@@ -12,9 +12,9 @@ from pathlib import Path
 # Add CLI to path
 sys.path.insert(0, str(Path(__file__).parent))
 
-from cli.utils import splash, info, table, console
-from cli.providers import list_providers
-from cli.styles import list_styles
+from ImagineerCLI.utils import splash, info, table, console
+from ImagineerCLI.providers import list_providers
+from ImagineerCLI.styles import list_styles
 
 
 def main():

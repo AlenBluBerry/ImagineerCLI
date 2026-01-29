@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-Verification script for bb-ai-cli installation.
+Verification script for imgcli installation.
 Run this to check if everything is set up correctly.
 """
 
@@ -37,11 +37,11 @@ def check_pip_installed():
 
 
 def check_package_installed():
-    """Check if bb-ai-cli is installed"""
-    print("✓ Checking bb-ai-cli installation...", end=" ")
+    """Check if imgcli is installed"""
+    print("✓ Checking imgcli installation...", end=" ")
     try:
         result = subprocess.run(
-            ["bb-ai-cli", "--version"],
+            ["imgcli", "--version"],
             capture_output=True,
             text=True,
             check=False,
@@ -50,10 +50,10 @@ def check_package_installed():
             print(f"✓ {result.stdout.strip()}")
             return True
         else:
-            print("✗ bb-ai-cli command not found")
+            print("✗ imgcli command not found")
             return False
     except FileNotFoundError:
-        print("✗ bb-ai-cli command not found")
+        print("✗ imgcli command not found")
         return False
 
 
@@ -62,7 +62,7 @@ def check_cli_help():
     print("✓ Checking CLI help...", end=" ")
     try:
         result = subprocess.run(
-            ["bb-ai-cli", "--help"],
+            ["imgcli", "--help"],
             capture_output=True,
             text=True,
             check=False,
@@ -83,7 +83,7 @@ def check_config_command():
     print("✓ Checking config command...", end=" ")
     try:
         result = subprocess.run(
-            ["bb-ai-cli", "config", "--help"],
+            ["imgcli", "config", "--help"],
             capture_output=True,
             text=True,
             check=False,
@@ -104,7 +104,7 @@ def check_api_keys():
     print("✓ Checking key management...", end=" ")
     try:
         result = subprocess.run(
-            ["bb-ai-cli", "config", "list"],
+            ["imgcli", "config", "list"],
             capture_output=True,
             text=True,
             check=False,
@@ -125,7 +125,7 @@ def check_models_command():
     print("✓ Checking models command...", end=" ")
     try:
         result = subprocess.run(
-            ["bb-ai-cli", "models", "list"],
+            ["imgcli", "models", "list"],
             capture_output=True,
             text=True,
             check=False,
@@ -144,13 +144,13 @@ def check_models_command():
 def main():
     """Run all verification checks"""
     print("\n" + "="*50)
-    print("  bb-ai-cli Installation Verification")
+    print("  imgcli Installation Verification")
     print("="*50 + "\n")
 
     checks = [
         ("Python Version", check_python_version),
         ("Pip", check_pip_installed),
-        ("bb-ai-cli Installation", check_package_installed),
+        ("imgcli Installation", check_package_installed),
         ("CLI Help", check_cli_help),
         ("Config Command", check_config_command),
         ("Key Management", check_api_keys),
@@ -174,11 +174,11 @@ def main():
     print("="*50 + "\n")
 
     if passed == total:
-        print("✅ All checks passed! You're ready to use bb-ai-cli\n")
+        print("✅ All checks passed! You're ready to use imgcli\n")
         print("Next steps:")
-        print("  1. Configure API key: bb-ai-cli config set-key gemini")
-        print("  2. Create something: bb-ai-cli create image 'Your prompt'")
-        print("  3. Explore: bb-ai-cli models list\n")
+        print("  1. Configure API key: imgcli config set-key gemini")
+        print("  2. Create something: imgcli create image 'Your prompt'")
+        print("  3. Explore: imgcli models list\n")
         return 0
     else:
         print("⚠️  Some checks failed. Please see INSTALL.md for help.\n")

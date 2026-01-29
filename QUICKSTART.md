@@ -1,4 +1,4 @@
-# 🚀 bb-ai-cli - Quick Installation Guide
+# 🚀 imgcli - Quick Installation Guide
 
 ## ⚡ 5-Minute Quick Start
 
@@ -10,8 +10,8 @@ install.bat
 
 Then:
 ```bash
-bb-ai-cli config set-key gemini
-bb-ai-cli create image "Your prompt here"
+imgcli config set-key gemini
+imgcli create image "Your prompt here"
 ```
 
 ### macOS/Linux
@@ -23,8 +23,8 @@ chmod +x install.sh
 
 Then:
 ```bash
-bb-ai-cli config set-key gemini
-bb-ai-cli create image "Your prompt here"
+imgcli config set-key gemini
+imgcli create image "Your prompt here"
 ```
 
 ---
@@ -60,92 +60,92 @@ pip install -e .
 
 ### Step 5: Verify Installation
 ```bash
-bb-ai-cli --version
+imgcli --version
 ```
 
-You should see: `bb-ai-cli, version 0.1.0`
+You should see: `imgcli, version 0.1.0`
 
 ### Step 6: Set Up API Key
 ```bash
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 # Paste your Gemini API key when prompted
 ```
 
 ### Step 7: Try It!
 ```bash
-bb-ai-cli create image "A serene mountain landscape"
+imgcli create image "A serene mountain landscape"
 ```
 
 ---
 
 ## 🎯 Usage Examples
 
-Once installed, you can use `bb-ai-cli` from anywhere:
+Once installed, you can use `imgcli` from anywhere:
 
 ### Create Assets
 ```bash
 # Simple image
-bb-ai-cli create image "A serene mountain landscape"
+imgcli create image "A serene mountain landscape"
 
 # Poster with style
-bb-ai-cli create poster --style cyberpunk "Music festival 2024"
+imgcli create poster --style cyberpunk "Music festival 2024"
 
 # UI with glassmorphism
-bb-ai-cli create ui --style glassmorphism "Fintech dashboard"
+imgcli create ui --style glassmorphism "Fintech dashboard"
 
 # Color palette
-bb-ai-cli create palette "Luxury brand identity"
+imgcli create palette "Luxury brand identity"
 
 # Fashion design
-bb-ai-cli create fashion "Sustainable streetwear collection"
+imgcli create fashion "Sustainable streetwear collection"
 
 # Comic panels
-bb-ai-cli create comic "Six-panel story"
+imgcli create comic "Six-panel story"
 
 # Mood board
-bb-ai-cli create moodboard --style editorial "Fashion collection"
+imgcli create moodboard --style editorial "Fashion collection"
 
 # Typography
-bb-ai-cli create typography "Tech startup brand"
+imgcli create typography "Tech startup brand"
 
 # Wireframe
-bb-ai-cli create wireframe "App layout"
+imgcli create wireframe "App layout"
 ```
 
 ### Configuration
 ```bash
 # Add more API keys
-bb-ai-cli config set-key gpt          # OpenAI
-bb-ai-cli config set-key sd           # Stable Diffusion
+imgcli config set-key gpt          # OpenAI
+imgcli config set-key sd           # Stable Diffusion
 
 # View configured keys
-bb-ai-cli config list
+imgcli config list
 
 # Show specific key (masked)
-bb-ai-cli config get-key gemini
+imgcli config get-key gemini
 
 # Delete a key
-bb-ai-cli config delete-key gemini
+imgcli config delete-key gemini
 ```
 
 ### Explore Models & Styles
 ```bash
 # List all models
-bb-ai-cli models list
+imgcli models list
 
 # Get model info
-bb-ai-cli models info gpt
+imgcli models info gpt
 
 # Show all styles
-bb-ai-cli models styles
+imgcli models styles
 ```
 
 ### Get Help
 ```bash
-bb-ai-cli --help
-bb-ai-cli create --help
-bb-ai-cli config --help
-bb-ai-cli models --help
+imgcli --help
+imgcli create --help
+imgcli config --help
+imgcli models --help
 ```
 
 ---
@@ -183,7 +183,7 @@ You need at least one API key to use the CLI.
 1. Go to https://makersuite.google.com/app/apikey
 2. Click "Get API Key"
 3. Copy the key
-4. Run: bb-ai-cli config set-key gemini
+4. Run: imgcli config set-key gemini
 5. Paste the key
 ```
 
@@ -192,7 +192,7 @@ You need at least one API key to use the CLI.
 1. Go to https://platform.openai.com/account/api-keys
 2. Create an API key
 3. Copy it
-4. Run: bb-ai-cli config set-key gpt
+4. Run: imgcli config set-key gpt
 5. Paste it
 ```
 
@@ -201,7 +201,7 @@ You need at least one API key to use the CLI.
 1. Go to https://platform.stability.ai/account/keys
 2. Create an API key
 3. Copy it
-4. Run: bb-ai-cli config set-key sd
+4. Run: imgcli config set-key sd
 5. Paste it
 ```
 
@@ -211,16 +211,16 @@ You need at least one API key to use the CLI.
 
 After installation, verify everything works:
 
-- [ ] Command exists: `bb-ai-cli --version`
-- [ ] Help works: `bb-ai-cli --help`
-- [ ] API key set: `bb-ai-cli config list`
-- [ ] Can create: `bb-ai-cli create image "test"`
+- [ ] Command exists: `imgcli --version`
+- [ ] Help works: `imgcli --help`
+- [ ] API key set: `imgcli config list`
+- [ ] Can create: `imgcli create image "test"`
 
 ---
 
 ## 🆘 Troubleshooting
 
-### "bb-ai-cli: command not found"
+### "imgcli: command not found"
 1. Make sure virtual environment is activated
 2. Try reinstalling: `pip install -e . --force-reinstall`
 3. Make sure you're in the right directory
@@ -231,7 +231,7 @@ After installation, verify everything works:
 
 ### "No API key configured"
 ```bash
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 ```
 
 ### "Permission denied" (macOS/Linux)
@@ -278,5 +278,5 @@ The package was converted to a proper installable CLI:
 **You're all set!** 🎨✨
 
 ```bash
-bb-ai-cli create image "Your first creative masterpiece"
+imgcli create image "Your first creative masterpiece"
 ```

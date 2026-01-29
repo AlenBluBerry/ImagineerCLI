@@ -1,4 +1,4 @@
-# 🎨 How to Install bb-ai-cli as a Global Command
+# 🎨 How to Install imgcli as a Global Command
 
 Follow these steps to install the Creative AI CLI as a system-wide command that you can use from anywhere.
 
@@ -25,25 +25,25 @@ source venv/bin/activate
 pip install -e .
 ```
 
-This installs `bb-ai-cli` and `bb_ai_cli` commands that work from anywhere.
+This installs `imgcli` and `bb_ai_cli` commands that work from anywhere.
 
 ### Step 4: Verify Installation
 ```bash
-bb-ai-cli --version
+imgcli --version
 # or
 bb_ai_cli --version
 ```
 
-You should see: `bb-ai-cli, version 0.1.0`
+You should see: `imgcli, version 0.1.0`
 
 ### Step 5: Configure API Key
 ```bash
-bb-ai-cli config set-key gemini
+imgcli config set-key gemini
 ```
 
 ### Step 6: Start Creating!
 ```bash
-bb-ai-cli create image "Your prompt here"
+imgcli create image "Your prompt here"
 ```
 
 ---
@@ -79,31 +79,31 @@ Once installed, you can use the CLI from any directory:
 
 ### Create Assets
 ```bash
-bb-ai-cli create image "A mountain landscape"
-bb-ai-cli create ui --style glassmorphism "Dashboard"
-bb-ai-cli create poster --model sd --style cyberpunk "Concert 2024"
+imgcli create image "A mountain landscape"
+imgcli create ui --style glassmorphism "Dashboard"
+imgcli create poster --model sd --style cyberpunk "Concert 2024"
 ```
 
 ### Manage API Keys
 ```bash
-bb-ai-cli config set-key gemini
-bb-ai-cli config set-key gpt
-bb-ai-cli config list
+imgcli config set-key gemini
+imgcli config set-key gpt
+imgcli config list
 ```
 
 ### Explore Models & Styles
 ```bash
-bb-ai-cli models list
-bb-ai-cli models styles
-bb-ai-cli models info gpt
+imgcli models list
+imgcli models styles
+imgcli models info gpt
 ```
 
 ### Get Help
 ```bash
-bb-ai-cli --help
-bb-ai-cli create --help
-bb-ai-cli config --help
-bb-ai-cli models --help
+imgcli --help
+imgcli create --help
+imgcli config --help
+imgcli models --help
 ```
 
 ---
@@ -140,7 +140,7 @@ pip install -e .
 
 ### Step 6: Test It Works
 ```powershell
-bb-ai-cli --version
+imgcli --version
 ```
 
 ---
@@ -153,7 +153,7 @@ bb-ai-cli --version
 3. Try reinstalling: `pip install -e . --force-reinstall`
 
 ### "No API key configured"
-Run: `bb-ai-cli config set-key gemini` and paste your API key
+Run: `imgcli config set-key gemini` and paste your API key
 
 ### "ModuleNotFoundError"
 1. Reinstall: `pip install -e . --force-reinstall`
@@ -169,7 +169,7 @@ Try: `pip install -e . --user`
 If you need to remove the CLI:
 
 ```bash
-pip uninstall bb-ai-cli
+pip uninstall imgcli
 ```
 
 ---
@@ -179,10 +179,10 @@ pip uninstall bb-ai-cli
 After installation, you should see:
 
 ```bash
-$ bb-ai-cli --help
-Usage: bb-ai-cli [OPTIONS] COMMAND [ARGS]...
+$ imgcli --help
+Usage: imgcli [OPTIONS] COMMAND [ARGS]...
 
-  ✨ Creative AI CLI (bb-ai-cli)
+  ✨ Creative AI CLI (imgcli)
   
   Terminal meets aesthetics. Powerful. Playful. Beautiful.
 
@@ -201,9 +201,9 @@ Commands:
 ## Next Steps
 
 1. ✅ Install the package
-2. ✅ Configure API key: `bb-ai-cli config set-key gemini`
-3. ✅ Create something: `bb-ai-cli create image "Your prompt"`
-4. ✅ Explore: `bb-ai-cli models list`
+2. ✅ Configure API key: `imgcli config set-key gemini`
+3. ✅ Create something: `imgcli create image "Your prompt"`
+4. ✅ Explore: `imgcli models list`
 
 ---
 
@@ -216,9 +216,9 @@ Commands:
 
 ---
 
-**That's it! You now have `bb-ai-cli` as a global command.** 🎨✨
+**That's it! You now have `imgcli` as a global command.** 🎨✨
 
 Test it:
 ```bash
-bb-ai-cli create image "A serene mountain landscape"
+imgcli create image "A serene mountain landscape"
 ```

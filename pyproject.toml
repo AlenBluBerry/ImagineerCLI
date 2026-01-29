@@ -3,7 +3,7 @@ requires = ["setuptools>=65.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "bb-ai-cli"
+name = "imgcli"
 version = "0.1.0"
 description = "Creative AI CLI - A terminal-based creative workstation for designers, artists, and creative technologists"
 readme = "README.md"
@@ -50,12 +50,12 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/bb-ai-cli"
-Documentation = "https://github.com/yourusername/bb-ai-cli#readme"
-Repository = "https://github.com/yourusername/bb-ai-cli"
+Homepage = "https://github.com/yourusername/imgcli"
+Documentation = "https://github.com/yourusername/imgcli#readme"
+Repository = "https://github.com/yourusername/imgcli"
 
 [project.scripts]
-bb-ai-cli = "cli.main:cli"
+imgcli = "cli.main:cli"
 bb_ai_cli = "cli.main:cli"
 
 [tool.setuptools]

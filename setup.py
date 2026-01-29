@@ -1,4 +1,4 @@
-"""Setup script for bb-ai-cli package."""
+"""Setup script for imgcli package."""
 
 from setuptools import setup, find_packages
 from pathlib import Path
@@ -8,7 +8,7 @@ readme_file = Path(__file__).parent / "README.md"
 long_description = readme_file.read_text(encoding="utf-8") if readme_file.exists() else ""
 
 setup(
-    name="bb-ai-cli",
+    name="imgcli",
     version="0.1.0",
     description="Creative AI CLI - Terminal-based creative workstation",
     long_description=long_description,
@@ -37,7 +37,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "bb-ai-cli=cli.main:cli",
+            "imgcli=cli.main:cli",
             "bb_ai_cli=cli.main:cli",
         ]
     },

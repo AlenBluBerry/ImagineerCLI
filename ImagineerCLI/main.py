@@ -5,9 +5,9 @@ A terminal-based creative workstation for designers, artists, and creative techn
 Built with Python, Rich, and pluggable AI providers.
 
 Usage:
-    bb-ai-cli create image --model gemini --style cyberpunk "A futuristic cityscape"
-    bb-ai-cli config set-key gpt
-    bb-ai-cli models list
+    imgcli create image --model gemini --style cyberpunk "A futuristic cityscape"
+    imgcli config set-key gpt
+    imgcli models list
 """
 
 import warnings
@@ -17,15 +17,15 @@ warnings.filterwarnings("ignore", category=DeprecationWarning)
 import click
 from pathlib import Path
 
-from cli.utils import splash, Colors, console
-from cli.commands import create_command, config_command, models_command
+from ImagineerCLI.utils import splash, Colors, console
+from ImagineerCLI.commands import create_command, config_command, models_command
 
 
 @click.group()
-@click.version_option(version="0.1.0", prog_name="bb-ai-cli")
+@click.version_option(version="0.1.0", prog_name="imgcli")
 def cli():
     """
-    ✨ Creative AI CLI (bb-ai-cli)
+    ✨ Creative AI CLI (imgcli)
     
     Terminal meets aesthetics. Powerful. Playful. Beautiful.
     """
@@ -46,12 +46,12 @@ def create(asset_type, prompt, model, style, temperature, max_tokens):
     ASSET_TYPE: image, ui, poster, comic, fashion, moodboard, wireframe, palette, typography
     
     Examples:
-        bb-ai-cli create image "A serene mountain landscape"
-        bb-ai-cli create poster --model sd --style cyberpunk "Product announcement"
-        bb-ai-cli create ui --style glassmorphism "Fintech dashboard"
+        imgcli create image "A serene mountain landscape"
+        imgcli create poster --model sd --style cyberpunk "Product announcement"
+        imgcli create ui --style glassmorphism "Fintech dashboard"
     """
     if not prompt:
-        from cli.utils import prompt_input
+        from ImagineerCLI.utils import prompt_input
         prompt = prompt_input("Enter your creative prompt")
     
     create_command(

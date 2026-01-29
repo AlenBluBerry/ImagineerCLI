@@ -14,8 +14,8 @@ import click
 from pathlib import Path
 from click import Group
 
-from cli.utils import splash, Colors, console
-from cli.commands import create_command, config_command, models_command
+from ImagineerCLI.utils import splash, Colors, console
+from ImagineerCLI.commands import create_command, config_command, models_command
 
 
 @click.group(cls=Group)
@@ -48,7 +48,7 @@ def create(asset_type, prompt, model, style, temperature, max_tokens):
         ai create ui --style glassmorphism "Fintech dashboard"
     """
     if not prompt:
-        from cli.utils import prompt_input
+        from ImagineerCLI.utils import prompt_input
         prompt = prompt_input("Enter your creative prompt")
     
     create_command(
